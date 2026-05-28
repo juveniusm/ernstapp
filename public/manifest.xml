@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+           xsi:type="ContentApp">
+  <Id>8621fd5f-054f-4612-a602-b1f175c4db4e</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Juvenius Martin</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+  <DisplayName DefaultValue="Ernst Angle" />
+  <Description DefaultValue="Interactive Ernst-angle visualization. Adjust TR and per-tissue T1 (Fat, Muscle, CSF) and watch the spoiled gradient-echo signal vs. flip-angle curves update in real time. The Ernst angle is the flip angle that maximizes signal for a given TR/T1." />
+  <IconUrl DefaultValue="https://juveniusm.github.io/ernstapp/icon-64.png" />
+  <HighResolutionIconUrl DefaultValue="https://juveniusm.github.io/ernstapp/icon-128.png" />
+  <SupportUrl DefaultValue="https://github.com/juveniusm/ernstapp" />
+  <AppDomains>
+    <AppDomain>https://juveniusm.github.io</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Presentation" />
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://juveniusm.github.io/ernstapp/index.html" />
+    <RequestedHeight>500</RequestedHeight>
+    <RequestedWidth>800</RequestedWidth>
+  </DefaultSettings>
+  <Permissions>Restricted</Permissions>
+</OfficeApp>

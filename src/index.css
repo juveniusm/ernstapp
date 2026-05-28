@@ -1,0 +1,28 @@
+:root {
+  /* Palette pulled from the InaCHD/APSACHD slide */
+  --bg: #d4e8dc;        /* pale sage-mint slide background */
+  --card: #e6f1e8;      /* slightly lighter card surface */
+  --card-border: #b6d2bd;
+  --text: #1d4e58;      /* deep teal (title color) */
+  --muted: #4a7785;     /* medium teal */
+  --track: #b6d2bd;
+  --accent: #2d6e7a;    /* focus / interactive teal */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
